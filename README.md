@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview
 |  |
 | ------- |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Kartikey-gith/Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [3360-stone-removal-game](https://github.com/Kartikey-gith/Questions/tree/master/3360-stone-removal-game) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -36,4 +37,8 @@ A collection of LeetCode questions to ace the coding interview
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kartikey-gith/Questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Simulation
+|  |
+| ------- |
+| [3360-stone-removal-game](https://github.com/Kartikey-gith/Questions/tree/master/3360-stone-removal-game) |
 <!---LeetCode Topics End-->
