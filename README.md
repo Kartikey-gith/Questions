@@ -41,4 +41,13 @@ A collection of LeetCode questions to ace the coding interview
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/Kartikey-gith/Questions/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Kartikey-gith/Questions/tree/master/3561-resulting-string-after-adjacent-removals) |
+## String
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Kartikey-gith/Questions/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Kartikey-gith/Questions/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
