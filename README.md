@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview
 | ------- |
 | [0001-two-sum](https://github.com/Kartikey-gith/Questions/tree/master/0001-two-sum) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Kartikey-gith/Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Kartikey-gith/Questions/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 ## Hash Table
 |  |
 | ------- |
@@ -50,4 +51,8 @@ A collection of LeetCode questions to ace the coding interview
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Kartikey-gith/Questions/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Sorting
+|  |
+| ------- |
+| [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Kartikey-gith/Questions/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 <!---LeetCode Topics End-->
