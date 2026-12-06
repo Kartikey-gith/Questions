@@ -14,11 +14,13 @@ A collection of LeetCode questions to ace the coding interview
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Kartikey-gith/Questions/tree/master/0001-two-sum) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/Kartikey-gith/Questions/tree/master/1015-smallest-integer-divisible-by-k) |
 ## Math
 |  |
 | ------- |
 | [0263-ugly-number](https://github.com/Kartikey-gith/Questions/tree/master/0263-ugly-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Kartikey-gith/Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/Kartikey-gith/Questions/tree/master/1015-smallest-integer-divisible-by-k) |
 | [3360-stone-removal-game](https://github.com/Kartikey-gith/Questions/tree/master/3360-stone-removal-game) |
 ## Depth-First Search
 |  |
@@ -71,4 +73,8 @@ A collection of LeetCode questions to ace the coding interview
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Kartikey-gith/Questions/tree/master/2097-valid-arrangement-of-pairs) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [1015-smallest-integer-divisible-by-k](https://github.com/Kartikey-gith/Questions/tree/master/1015-smallest-integer-divisible-by-k) |
 <!---LeetCode Topics End-->
