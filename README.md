@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview
 ## Math
 |  |
 | ------- |
+| [0263-ugly-number](https://github.com/Kartikey-gith/Questions/tree/master/0263-ugly-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Kartikey-gith/Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [3360-stone-removal-game](https://github.com/Kartikey-gith/Questions/tree/master/3360-stone-removal-game) |
 ## Depth-First Search
