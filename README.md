@@ -86,4 +86,8 @@ A collection of LeetCode questions to ace the coding interview
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kartikey-gith/Questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/Kartikey-gith/Questions/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
