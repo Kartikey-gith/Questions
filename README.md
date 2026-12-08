@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Kartikey-gith/Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Kartikey-gith/Questions/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Kartikey-gith/Questions/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/Kartikey-gith/Questions/tree/master/2256-minimum-average-difference) |
 ## Hash Table
 |  |
 | ------- |
@@ -90,4 +91,8 @@ A collection of LeetCode questions to ace the coding interview
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/Kartikey-gith/Questions/tree/master/0175-combine-two-tables) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/Kartikey-gith/Questions/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
