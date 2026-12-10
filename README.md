@@ -11,11 +11,13 @@ A collection of LeetCode questions to ace the coding interview
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Kartikey-gith/Questions/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Kartikey-gith/Questions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Kartikey-gith/Questions/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/Kartikey-gith/Questions/tree/master/2295-replace-elements-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Kartikey-gith/Questions/tree/master/0001-two-sum) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/Kartikey-gith/Questions/tree/master/1015-smallest-integer-divisible-by-k) |
+| [2295-replace-elements-in-an-array](https://github.com/Kartikey-gith/Questions/tree/master/2295-replace-elements-in-an-array) |
 ## Math
 |  |
 | ------- |
@@ -48,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview
 ## Simulation
 |  |
 | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/Kartikey-gith/Questions/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/Kartikey-gith/Questions/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Kartikey-gith/Questions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## String
