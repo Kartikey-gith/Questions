@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kartikey-gith/Questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Kartikey-gith/Questions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3983-subsequence-after-one-replacement](https://github.com/Kartikey-gith/Questions/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
@@ -98,4 +99,8 @@ A collection of LeetCode questions to ace the coding interview
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/Kartikey-gith/Questions/tree/master/2256-minimum-average-difference) |
+## Two Pointers
+|  |
+| ------- |
+| [3983-subsequence-after-one-replacement](https://github.com/Kartikey-gith/Questions/tree/master/3983-subsequence-after-one-replacement) |
 <!---LeetCode Topics End-->
