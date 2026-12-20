@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview
 ## String
 |  |
 | ------- |
+| [0459-repeated-substring-pattern](https://github.com/Kartikey-gith/Questions/tree/master/0459-repeated-substring-pattern) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Kartikey-gith/Questions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Kartikey-gith/Questions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kartikey-gith/Questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -129,4 +130,16 @@ A collection of LeetCode questions to ace the coding interview
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Kartikey-gith/Questions/tree/master/2104-sum-of-subarray-ranges) |
+## String Matching
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/Kartikey-gith/Questions/tree/master/0459-repeated-substring-pattern) |
+## Z Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/Kartikey-gith/Questions/tree/master/0459-repeated-substring-pattern) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/Kartikey-gith/Questions/tree/master/0459-repeated-substring-pattern) |
 <!---LeetCode Topics End-->
