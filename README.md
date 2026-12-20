@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Kartikey-gith/Questions/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Kartikey-gith/Questions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Kartikey-gith/Questions/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/Kartikey-gith/Questions/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/Kartikey-gith/Questions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Kartikey-gith/Questions/tree/master/2295-replace-elements-in-an-array) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Kartikey-gith/Questions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview
 ## Stack
 |  |
 | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Kartikey-gith/Questions/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Kartikey-gith/Questions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Sorting
 |  |
@@ -123,4 +125,8 @@ A collection of LeetCode questions to ace the coding interview
 |  |
 | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Kartikey-gith/Questions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Kartikey-gith/Questions/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
