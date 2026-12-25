@@ -29,17 +29,20 @@ A collection of LeetCode questions to ace the coding interview
 | ------- |
 | [0263-ugly-number](https://github.com/Kartikey-gith/Questions/tree/master/0263-ugly-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Kartikey-gith/Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0672-bulb-switcher-ii](https://github.com/Kartikey-gith/Questions/tree/master/0672-bulb-switcher-ii) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/Kartikey-gith/Questions/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Kartikey-gith/Questions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [3360-stone-removal-game](https://github.com/Kartikey-gith/Questions/tree/master/3360-stone-removal-game) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Kartikey-gith/Questions/tree/master/0672-bulb-switcher-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kartikey-gith/Questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Kartikey-gith/Questions/tree/master/2097-valid-arrangement-of-pairs) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Kartikey-gith/Questions/tree/master/0672-bulb-switcher-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kartikey-gith/Questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Graph Theory
 |  |
@@ -153,4 +156,8 @@ A collection of LeetCode questions to ace the coding interview
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kartikey-gith/Questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Kartikey-gith/Questions/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
