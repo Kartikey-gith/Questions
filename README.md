@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview
 | ------- |
 | [0001-two-sum](https://github.com/Kartikey-gith/Questions/tree/master/0001-two-sum) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/Kartikey-gith/Questions/tree/master/1015-smallest-integer-divisible-by-k) |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Kartikey-gith/Questions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2262-total-appeal-of-a-string](https://github.com/Kartikey-gith/Questions/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Kartikey-gith/Questions/tree/master/2295-replace-elements-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kartikey-gith/Questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/Kartikey-gith/Questions/tree/master/0459-repeated-substring-pattern) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Kartikey-gith/Questions/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Kartikey-gith/Questions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Kartikey-gith/Questions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kartikey-gith/Questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2262-total-appeal-of-a-string](https://github.com/Kartikey-gith/Questions/tree/master/2262-total-appeal-of-a-string) |
@@ -155,9 +157,14 @@ A collection of LeetCode questions to ace the coding interview
 ## Counting
 |  |
 | ------- |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Kartikey-gith/Questions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kartikey-gith/Questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Kartikey-gith/Questions/tree/master/0672-bulb-switcher-ii) |
+## Sliding Window
+|  |
+| ------- |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Kartikey-gith/Questions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 <!---LeetCode Topics End-->
