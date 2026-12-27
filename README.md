@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview
 | [1015-smallest-integer-divisible-by-k](https://github.com/Kartikey-gith/Questions/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Kartikey-gith/Questions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [3360-stone-removal-game](https://github.com/Kartikey-gith/Questions/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/Kartikey-gith/Questions/tree/master/3894-traffic-signal-color) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview
 | [2295-replace-elements-in-an-array](https://github.com/Kartikey-gith/Questions/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/Kartikey-gith/Questions/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Kartikey-gith/Questions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/Kartikey-gith/Questions/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -75,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview
 | [2262-total-appeal-of-a-string](https://github.com/Kartikey-gith/Questions/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kartikey-gith/Questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Kartikey-gith/Questions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/Kartikey-gith/Questions/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/Kartikey-gith/Questions/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
