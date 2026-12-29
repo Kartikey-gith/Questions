@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview
 | ------- |
 | [0001-two-sum](https://github.com/Kartikey-gith/Questions/tree/master/0001-two-sum) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Kartikey-gith/Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0561-array-partition](https://github.com/Kartikey-gith/Questions/tree/master/0561-array-partition) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Kartikey-gith/Questions/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Kartikey-gith/Questions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Kartikey-gith/Questions/tree/master/2097-valid-arrangement-of-pairs) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview
 ## Sorting
 |  |
 | ------- |
+| [0561-array-partition](https://github.com/Kartikey-gith/Questions/tree/master/0561-array-partition) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Kartikey-gith/Questions/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kartikey-gith/Questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Eulerian Circuit
@@ -119,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview
 ## Greedy
 |  |
 | ------- |
+| [0561-array-partition](https://github.com/Kartikey-gith/Questions/tree/master/0561-array-partition) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kartikey-gith/Questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kartikey-gith/Questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Database
@@ -181,4 +184,8 @@ A collection of LeetCode questions to ace the coding interview
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Kartikey-gith/Questions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Counting Sort
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/Kartikey-gith/Questions/tree/master/0561-array-partition) |
 <!---LeetCode Topics End-->
