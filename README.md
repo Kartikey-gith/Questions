@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Kartikey-gith/Questions/tree/master/0001-two-sum) |
+| [0048-rotate-image](https://github.com/Kartikey-gith/Questions/tree/master/0048-rotate-image) |
 | [0056-merge-intervals](https://github.com/Kartikey-gith/Questions/tree/master/0056-merge-intervals) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Kartikey-gith/Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0561-array-partition](https://github.com/Kartikey-gith/Questions/tree/master/0561-array-partition) |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Kartikey-gith/Questions/tree/master/0048-rotate-image) |
 | [0263-ugly-number](https://github.com/Kartikey-gith/Questions/tree/master/0263-ugly-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Kartikey-gith/Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0672-bulb-switcher-ii](https://github.com/Kartikey-gith/Questions/tree/master/0672-bulb-switcher-ii) |
@@ -198,4 +200,8 @@ A collection of LeetCode questions to ace the coding interview
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Kartikey-gith/Questions/tree/master/0056-merge-intervals) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/Kartikey-gith/Questions/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
