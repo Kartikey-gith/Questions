@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview
 | ------- |
 | [0001-two-sum](https://github.com/Kartikey-gith/Questions/tree/master/0001-two-sum) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/Kartikey-gith/Questions/tree/master/1015-smallest-integer-divisible-by-k) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Kartikey-gith/Questions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Kartikey-gith/Questions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Kartikey-gith/Questions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/Kartikey-gith/Questions/tree/master/2262-total-appeal-of-a-string) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/Kartikey-gith/Questions/tree/master/0459-repeated-substring-pattern) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Kartikey-gith/Questions/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Kartikey-gith/Questions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Kartikey-gith/Questions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Kartikey-gith/Questions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Kartikey-gith/Questions/tree/master/2053-kth-distinct-string-in-an-array) |
